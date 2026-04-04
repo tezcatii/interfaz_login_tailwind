@@ -1,11 +1,89 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Moderno</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <h1>Ramas en Git repaso</h1>
+<body class="bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-500 flex items-center justify-center min-h-screen">
+
+  <!-- Fondo decorativo -->
+  <div class="absolute w-96 h-96 bg-pink-400 rounded-full mix-blend-multiply filter blur-3xl opacity-30 top-10 left-10 animate-pulse"></div>
+  <div class="absolute w-96 h-96 bg-indigo-400 rounded-full mix-blend-multiply filter blur-3xl opacity-30 bottom-10 right-10 animate-pulse"></div>
+
+  <!-- Card -->
+  <div class="relative backdrop-blur-lg bg-white/20 border border-white/30 shadow-2xl rounded-3xl p-8 w-full max-w-md text-white">
+
+    <h2 class="text-3xl font-extrabold text-center mb-6 tracking-wide">
+      Bienvenido
+    </h2>
+
+    <p class="text-center text-sm text-white/80 mb-6">
+      Inicia sesión para continuar
+    </p>
+
+    <form>
+      <!-- Email -->
+      <div class="mb-4">
+        <input 
+          type="email" 
+          placeholder="Correo electrónico"
+          class="w-full px-4 py-3 rounded-lg bg-white/20 placeholder-white/70 text-white focus:outline-none focus:ring-2 focus:ring-pink-300"
+        >
+      </div>
+
+      <!-- Password -->
+      <div class="mb-4">
+        <input 
+          type="password" 
+          placeholder="Contraseña"
+          class="w-full px-4 py-3 rounded-lg bg-white/20 placeholder-white/70 text-white focus:outline-none focus:ring-2 focus:ring-pink-300"
+        >
+      </div>
+
+      <!-- Options -->
+      <div class="flex justify-between items-center text-sm mb-6 text-white/80">
+        <label class="flex items-center">
+          <input type="checkbox" class="mr-2 accent-pink-400">
+          Recordarme
+        </label>
+        <a href="#" class="hover:underline">¿Olvidaste?</a>
+      </div>
+
+      <!-- Button -->
+      <button 
+        type="submit"
+        class="w-full py-3 rounded-lg bg-gradient-to-r from-pink-500 to-indigo-500 font-semibold hover:scale-105 transform transition duration-300 shadow-lg"
+      >
+        Entrar
+      </button>
+    </form>
+
+    <!-- Divider -->
+    <div class="flex items-center my-6">
+      <div class="flex-grow h-px bg-white/30"></div>
+      <span class="px-3 text-sm text-white/70">o</span>
+      <div class="flex-grow h-px bg-white/30"></div>
+    </div>
+
+    <!-- Social -->
+    <div class="flex gap-3">
+      <button class="w-full py-2 bg-white/20 rounded-lg hover:bg-white/30 transition">
+        Google
+      </button>
+      <button class="w-full py-2 bg-white/20 rounded-lg hover:bg-white/30 transition">
+        GitHub
+      </button>
+    </div>
+
+    <!-- Register -->
+    <p class="text-center text-sm mt-6 text-white/80">
+      ¿No tienes cuenta?
+      <a href="#" class="font-semibold hover:underline">Regístrate</a>
+    </p>
+
+  </div>
+
 </body>
 </html>
